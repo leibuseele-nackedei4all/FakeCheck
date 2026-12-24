@@ -1,0 +1,23 @@
+{
+  "name": "fakecheck-sift",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FakeCheck – ein minimalistischer SIFT-Checker für Social-Media-Inhalte",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "vite build",
+    "start": "NODE_ENV=production node server.js",
+    "test": "node --test server/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.6"
+  }
+}
